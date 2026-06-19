@@ -1,0 +1,1 @@
+# MakalahStima_13524128
