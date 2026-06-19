@@ -1,0 +1,79 @@
+==================================================
+SHIKAKU SOLVER
+==================================================
+
+Puzzle: input/5x5/5x5_06.txt
+Grid size: 5x5
+Jumlah clue: 10
+
+Grid:
+ .  .  2  4  .
+ 2  .  2  .  .
+ 2  .  3  .  .
+ .  3  .  2  .
+ .  2  .  3  .
+
+==================================================
+NAIVE SOLVER
+==================================================
+
+--------------------------------------------------
+Solved: True
+Nodes: 12
+Backtracks: 1
+Time: 0.62 ms
+
+Final Solution Layout:
+ 3  1  1  2  2
+ 3  4  4  2  2
+ 5  5  6  6  6
+ 7  7  7  8  8
+ 9  9 10 10 10
+
+Rectangle details:
+  1. Clue at (0,2) -> 1x2 (area=2)
+  2. Clue at (0,3) -> 2x2 (area=4)
+  3. Clue at (1,0) -> 2x1 (area=2)
+  4. Clue at (1,2) -> 1x2 (area=2)
+  5. Clue at (2,0) -> 1x2 (area=2)
+  6. Clue at (2,2) -> 1x3 (area=3)
+  7. Clue at (3,1) -> 1x3 (area=3)
+  8. Clue at (3,3) -> 1x2 (area=2)
+  9. Clue at (4,1) -> 1x2 (area=2)
+  10. Clue at (4,3) -> 1x3 (area=3)
+
+==================================================
+MRV SOLVER
+==================================================
+
+--------------------------------------------------
+Solved: True
+Nodes: 11
+Backtracks: 0
+Time: 2.47 ms
+
+Final Solution Layout:
+ 4  1  1  2  2
+ 4  3  3  2  2
+ 6  6  7  7  7
+ 5  5  5  8  8
+10 10  9  9  9
+
+Rectangle details:
+  1. Clue at (0,2) -> 1x2 (area=2)
+  2. Clue at (0,3) -> 2x2 (area=4)
+  3. Clue at (1,2) -> 1x2 (area=2)
+  4. Clue at (1,0) -> 2x1 (area=2)
+  5. Clue at (3,1) -> 1x3 (area=3)
+  6. Clue at (2,0) -> 1x2 (area=2)
+  7. Clue at (2,2) -> 1x3 (area=3)
+  8. Clue at (3,3) -> 1x2 (area=2)
+  9. Clue at (4,3) -> 1x3 (area=3)
+  10. Clue at (4,1) -> 1x2 (area=2)
+
+==================================================
+PERBANDINGAN
+==================================================
+Nodes     -> Naive: 12 | MRV: 11
+Backtrack -> Naive: 1 | MRV: 0
+Waktu     -> Naive: 0.62 ms | MRV: 2.47 ms
